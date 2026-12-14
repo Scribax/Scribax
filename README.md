@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hey, I'm Scribax. Full-Stack and Mobile Developer.">
+  <img src="assets/header.svg" width="100%" alt="Hey, I'm Scribax. Systems Engineering student at UTN.">
 </p>
 
 <p align="center">
@@ -10,19 +10,21 @@
 
 ### 👨‍💻 About me
 
-- 💻 **Full-Stack & Mobile Developer** building end-to-end web, mobile, desktop, and 3D applications
+- 🎓 Systems Engineering student at **UTN** (Universidad Tecnológica Nacional)
 
-- 🎰 **[BOSTONCLUB](https://github.com/Scribax/BOSTONCLUB)** <a href="https://github.com/Scribax/BOSTONCLUB/stargazers"><img src="https://img.shields.io/github/stars/Scribax/BOSTONCLUB?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on BOSTONCLUB"></a><br>VIP loyalty ecosystem — Expo / React Native app, Next.js 15 admin panel, Express + Prisma + PostgreSQL API, and a 3D roulette in Blender
+- 🌱 Always learning, experimenting, and building projects to get better every day
 
-- 🚚 **[BOSTON-TRACKER-V2.0](https://github.com/Scribax/BOSTON-TRACKER-V2.0)** <a href="https://github.com/Scribax/BOSTON-TRACKER-V2.0/stargazers"><img src="https://img.shields.io/github/stars/Scribax/BOSTON-TRACKER-V2.0?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on BOSTON-TRACKER-V2.0"></a><br>Real-time GPS delivery tracking system with a web admin dashboard, Flutter Android driver app, and Node.js backend
+- 🎰 **[BOSTONCLUB](https://github.com/Scribax/BOSTONCLUB)** <a href="https://github.com/Scribax/BOSTONCLUB/stargazers"><img src="https://img.shields.io/github/stars/Scribax/BOSTONCLUB?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on BOSTONCLUB"></a><br>VIP loyalty app — Expo / React Native, Next.js 15, Express + Prisma + PostgreSQL, and a 3D roulette in Blender
 
-- 🍔 **[Comandix](https://github.com/Scribax/Comandix)** <a href="https://github.com/Scribax/Comandix/stargazers"><img src="https://img.shields.io/github/stars/Scribax/Comandix?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on Comandix"></a><br>Multi-tenant SaaS restaurant POS platform built with NestJS, TypeORM, PostgreSQL, Redis, and Flutter Desktop
+- 🚚 **[BOSTON-TRACKER-V2.0](https://github.com/Scribax/BOSTON-TRACKER-V2.0)** <a href="https://github.com/Scribax/BOSTON-TRACKER-V2.0/stargazers"><img src="https://img.shields.io/github/stars/Scribax/BOSTON-TRACKER-V2.0?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on BOSTON-TRACKER-V2.0"></a><br>Real-time GPS delivery tracking app with a web dashboard, Flutter Android app, and Node.js backend
 
-- 📺 **[INFI-TV](https://github.com/Scribax/INFI-TV)** <a href="https://github.com/Scribax/INFI-TV/stargazers"><img src="https://img.shields.io/github/stars/Scribax/INFI-TV?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on INFI-TV"></a><br>Full IPTV platform monorepo with custom backend, admin panel, and Android client using activation-code auth and device limits
+- 🍔 **[Comandix](https://github.com/Scribax/Comandix)** <a href="https://github.com/Scribax/Comandix/stargazers"><img src="https://img.shields.io/github/stars/Scribax/Comandix?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on Comandix"></a><br>Restaurant POS project built with NestJS, TypeORM, PostgreSQL, Redis, and Flutter Desktop
 
-- 📦 **[Distribuidora-PEREZ](https://github.com/Scribax/Distribuidora-PEREZ)** <a href="https://github.com/Scribax/Distribuidora-PEREZ/stargazers"><img src="https://img.shields.io/github/stars/Scribax/Distribuidora-PEREZ?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on Distribuidora-PEREZ"></a><br>Custom end-to-end operations and management platform built for a distribution business
+- 📺 **[INFI-TV](https://github.com/Scribax/INFI-TV)** <a href="https://github.com/Scribax/INFI-TV/stargazers"><img src="https://img.shields.io/github/stars/Scribax/INFI-TV?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on INFI-TV"></a><br>IPTV platform monorepo with a custom backend, admin panel, and Android app using activation-code auth
 
-- 💬 Ask me about **TypeScript, Next.js, NestJS, Flutter, React Native & PostgreSQL**
+- 📦 **[Distribuidora-PEREZ](https://github.com/Scribax/Distribuidora-PEREZ)** <a href="https://github.com/Scribax/Distribuidora-PEREZ/stargazers"><img src="https://img.shields.io/github/stars/Scribax/Distribuidora-PEREZ?style=flat&label=%E2%98%85&labelColor=555555&color=ff5a3c" alt="Stars on Distribuidora-PEREZ"></a><br>Management app built to organize daily operations for a distribution business
+
+- 💬 Currently learning and exploring **TypeScript, Next.js, NestJS, Flutter, React Native & PostgreSQL**
 
 ### 🤝 Connect with me
 
