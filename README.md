@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hey, I'm Scribax. Systems Engineering student at UTN.">
+  <img src="assets/banner.svg" width="100%" alt="Hey, I'm Scribax. Systems Engineering student at UTN.">
 </p>
 
 <p align="center">
